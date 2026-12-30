@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Information System</title>
+</head>
+<body>
+
+  <h1>STUDENT INFORMATION SYSTEM</h1>
+
+  <form>
+    <p>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name">
+    </p>
+
+    <p>
+      <label for="fname">Father's name :</label>
+      <input type="text" id="fname" name="fname">
+    </p>
+
+    <p>
+      <label for="mname">Mother's name :</label>
+      <input type="text" id="mname" name="mname">
+    </p>
+
+    <p>
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob">
+    </p>
+
+    <p>
+      <strong>Gender:</strong><br>
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">Male</label><br>
+
+      <input type="radio" id="female" name="gender" value="Female" checked>
+      <label for="female">Female</label><br>
+
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label>
+    </p>
+
+    <p>
+      <label for="address"><strong>Communication Address:</strong></label><br>
+      <textarea id="address" name="address" rows="6" cols="45"></textarea>
+    </p>
+
+    <p>
+      <label for="trade"><strong>TRADE :</strong></label>
+      <select id="trade" name="trade">
+        <option value="t1">COPA</option>
+        <option value="t2" selected>Information Technology</option>
+        <option value="t3">Information Communication Technology &amp; System Maintenance</option>
+        <option value="t4">Computer Hardware &amp; Network Maintenance</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="languages"><strong>Languages you know:</strong></label><br>
+      <select id="languages" name="languages" multiple size="4">
+        <option value="Tamil" selected>Tamil</option>
+        <option value="Hindi" selected>Hindi</option>
+        <option value="English" selected>English</option>
+        <option value="Malayalam">Malayalam</option>
+        <option value="Gujarati">Gujarati</option>
+      </select>
+    </p>
+
+    <p>
+      <strong>Computer Knowledge:</strong><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" id="win" name="knowledge" value="Windows OS">
+      <label for="win">Windows OS</label><br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" id="office" name="knowledge" value="Microsoft Office">
+      <label for="office">Microsoft Office</label><br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" id="html" name="knowledge" value="Hyper Text Markup Language">
+      <label for="html">Hyper Text Markup Language</label><br>
+
+      &nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" id="css" name="knowledge" value="Cascaded Style Sheet">
+      <label for="css">Cascaded Style Sheet</label>
+    </p>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+
+</body>
+</html>
